@@ -1,38 +1,16 @@
-# 👋 Hi, I'm Ransom Robins Fernando!
+# Ransom Robins Fernando
 
-🎓 MSc Business Analytics @ University of Birmingham  
-📍 Birmingham, UK | 📧 ransomrobinsfernando@gmail.com  
+Healthcare data analyst working across medicines optimisation, real-world evidence and health economics. MSc Business Analytics (Merit), University of Birmingham. Previously 2.5 years at Infosys supporting Novartis, where Python automation cut a manual process from over two hours to under 15 minutes (~87%).
 
----
+📍 Birmingham, UK · [LinkedIn](https://www.linkedin.com/in/ransom-robinsfernando) · ransomrobinsfernando@gmail.com
 
-## 💼 What I Do
-- 🔍 Predictive Analytics | Data Mining | Machine Learning | Regression & Classification Models  
-- 📊 Business Intelligence & Dashboards (Tableau, Power BI)  
-- 🔄 Process Automation | Client-Focused Solutions | Data Storytelling  
-- 📈 CRISP-DM | EDA | Model Validation | Deployment-ready Solutions
+## Featured work
+- **[MEDVALUE](https://github.com/ransom3098/MEDVALUE)** — independent medicines value platform analysing NHS prescribing: £31.86m dapagliflozin actual cost in May 2025, decomposed into volume, tablets per item and cost per tablet across 42 ICBs. Python/SQL pipeline, Power BI (55 DAX measures), budget-impact simulator and MUVE conversational layer.
+- **[NHS Hospital Admissions & Dementia Care Dashboards](https://github.com/ransom3098/NHS-Hospital-Admissions-Dementia-Care-Dashboards)** — Power BI reporting on hospital activity.
+- **[Steam Game Success Prediction](https://github.com/ransom3098/steam-game-success-prediction)** — CRISP-DM clustering, classification and regression in Python.
 
----
+## Skills
+Python · SQL · R · Power BI · Tableau · Advanced Excel · Statistical modelling · Data quality & reconciliation · Information governance
 
-## 🛠 Skills & Tools
-
-**Languages**: Python, R, SQL, Java, HTML/CSS  
-**Frameworks**: Scikit-learn, SPSS, Minitab  
-**Other Tools**: Power BI, Tableau, ServiceNow, Microsoft Office, Git, Jupyter, Linux/Windows OS  
-
----
-
-## 🌱 Currently Exploring
-- Advanced Forecasting Models  
-- Real-time Dashboard Integration  
-- GenAI and Business Use Cases  
-
----
-
-## 🤝 Let's Connect!
-
-📧 [Email](mailto:ransomrobinsfernando@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/ransom-robinsfernando)  
-
----
-
-> 🚀 Passionate about blending analytics with business strategy to drive measurable impact.
+## Interests
+Medicines value · RWE/HEOR · Decision modelling · HTA
